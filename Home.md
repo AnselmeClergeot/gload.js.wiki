@@ -40,13 +40,17 @@ If your website already uses canvas, you need to inform which canvas element wil
 ## 4) Adding files to load
 The next thing to do is to tell to gload.js *"Hey, I want to load this file, this one, this one too..."*
 
-Do that like this : 
+gload will load your objects. That means you need to declare your objects like that : 
 
-`myLoading.addFile(path, type, size)`
+`var myImage = new Image()
+//or
+var myAudio = new Audio()`
+
+Then you will give your objects to gload.js, with giving the path of the file : 
+
+`myLoading.addFileToLoad(myImage, path, size)`
 
 **path** is the path (relative or not) to the file.
-
-**type** is a string that can be "Image" or "Audio".
 
 **size** is the size of the file in kb. (gload.js needs this information to prepare proportional loading chunks, so that a  1Gb file not represents same distance as 100Mb file in the loading bar.
 
@@ -57,6 +61,7 @@ When you are ready to start loading the files and to show the loading bar, just 
 
 **You should now see a loading bar ! **
 
+**When loading is finished, you can now use your objects that you declared ! **
 ### You now know how to use the basics of **gload.js**. Now let's get deeper by learning new cool things to customize our loading bar !
 
 ## A border on your loading bar
