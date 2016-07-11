@@ -59,3 +59,32 @@ When you are ready to start loading the files and to show the loading bar, just 
 
 ### You now know how to use the basics of **gload.js**. Now let's get deeper by learning new cool things to customize our loading bar !
 
+## A border on your loading bar
+
+If you want your loading bar to have a border of a specific color, you just have to call : 
+
+`myLoading.setBorder(width, color)`
+
+**width** is the width in pixel of the border.
+
+**color** is the color (string) of the border.
+
+## Change the colors of your loading bar
+
+If you wish to change the colors of your loading bar, it is possible. 
+
+`myLoading.setColors(backgroudColor, fillColor);`
+
+## Textures for you
+
+You know how to set colors to your bar. But what if you want to put textures on your loading bar ? 
+
+To set the texture of the fill bar : 
+
+`myLoading.setFillImage(path);`
+
+To set the texture of the background of the loading bar : 
+
+`myLoading.setBackgroundImage(path);`
+
+### Have fun with gload.js !
