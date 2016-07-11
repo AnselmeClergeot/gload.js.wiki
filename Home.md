@@ -59,9 +59,10 @@ Then you will give your objects to gload.js, with giving the path of the file :
 When you are ready to start loading the files and to show the loading bar, just do : 
 `myLoading.start()`
 
-**You should now see a loading bar ! **
+**You should now see a loading bar !**
 
-**When loading is finished, you can now use your objects that you declared ! **
+**When loading is finished, you can now use your objects that you declared !**
+
 ### You now know how to use the basics of **gload.js**. Now let's get deeper by learning new cool things to customize our loading bar !
 
 ## A border on your loading bar
