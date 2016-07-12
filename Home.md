@@ -103,6 +103,6 @@ But it can be useful to set an amount of time before making the canvas disappear
 
 *Time parameter must be in milliseconds.*
 
-**Very important : this feature can be useful (and is often necessary) for very fast loadings. If the loading was too fast, it is possible that gload.js does not had time to display anything. So if nothing appears on screen, maybe the loading was too fast. Change the delete time !**
+**If you tell gload.js to create his own canvas (if you do not use your own), very fast loadings will generate very fast loadings bars (< 1 frame) and canvas will be destroyed just after. So for fast loadings don't forget to put a momentum to avoid ugly effects of flashing or invisible bars.**
 
 ### Have fun with gload.js !
