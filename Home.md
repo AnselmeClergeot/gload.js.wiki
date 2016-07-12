@@ -93,4 +93,16 @@ To set the texture of the background of the loading bar :
 
 `myLoading.setBackgroundImage(path);`
 
+## Destroying loading bar after loading
+
+By default, when loading is finished, the canvas containing the loading bar is removed instantly. Even if the loading bar was displayed in your canvas. Nah, just kiddin' ! :yum: Canvas will be destroyed only if it has been created by gload.js.
+
+But it can be useful to set an amount of time before making the canvas disappear. If you want to display the loading bar 1 second after the loading has been finished, just call : 
+
+`myLoading.setCloseTime(1000)`
+
+*Time parameter must be in milliseconds.*
+
+**Very important : this feature can be useful (and is often necessary) for very fast loadings. If the loading was too fast, it is possible that gload.js does not had time to display anything. So if nothing appears on screen, maybe the loading was too fast. Change the delete time !**
+
 ### Have fun with gload.js !
