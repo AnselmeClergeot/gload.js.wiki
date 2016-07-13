@@ -145,6 +145,6 @@ myLoading.setCloseTime(1000)
 
 *Time parameter must be in milliseconds.*
 
-**If you tell gload.js to create his own canvas (if you do not use your own), very fast loadings will generate very fast loadings bars (< 1 frame) and canvas will be destroyed just after. So for fast loadings don't forget to put a momentum to avoid ugly effects of flashing or invisible bars.**
+**For fast loadings don't forget to put a momentum to avoid ugly effects of flashing or invisible bars.**
 
 ### Have fun with gload.js !
