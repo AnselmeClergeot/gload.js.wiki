@@ -8,7 +8,9 @@ You will learn quickly how to use all the features handled by gload.js.
 
 You need to include the script "gload-min.js" to your app :
 
-`<script src="gload-min.js"></script>`
+```javascript
+<script src="gload-min.js"></script>
+```
 
 **It is recommended to include gload-min.js and your code that use it AFTER the body section.**
 
@@ -16,7 +18,9 @@ You need to include the script "gload-min.js" to your app :
 
 Now we can use gload.js. Let's start by initializing a progressBar object : 
 
-`var myLoading = new progressBar(width, height, background, fill);`
+```javascript
+var myLoading = new progressBar(width, height, background, fill);
+```
 
 You need to tell the width, height, background color and fill color of your loading bar.
 
@@ -31,7 +35,9 @@ gload.js will not create a canvas element in this case.
 
 If your website already uses canvas, you need to inform which canvas element will be used to display the loading bar : 
 
-`myLoading.setCanvas(canvas, x, y)`
+```javascript
+myLoading.setCanvas(canvas, x, y);
+```
 
 **canvas** is the javascript variable that represents the canvas element. (var foo = document.getElementById(myCanvas))
 
@@ -55,20 +61,24 @@ myLoading.draw();
 fps);
 ```
 
-Do not forget to clear your canvas, .draw() function do not clear it for you.
+Do not forget to clear your canvas, .draw() function does not clear it for you.
 
 ## 4) Adding files to load
 The next thing to do is to tell to gload.js *"Hey, I want to load this file, this one, this one too..."*
 
 gload will load your objects. That means you need to declare your objects like that : 
 
-`var myImage = new Image()
+```javascript
+var myImage = new Image()
 //or
-var myAudio = new Audio()`
+var myAudio = new Audio()
+```
 
 Then you will give your objects to gload.js, with giving the path of the file : 
 
-`myLoading.addFileToLoad(myImage, path, size)`
+```javascript
+myLoading.addFileToLoad(myImage, path, size)
+```
 
 **path** is the path (relative or not) to the file.
 
@@ -76,10 +86,12 @@ Then you will give your objects to gload.js, with giving the path of the file :
 
 ## 5) Tell gload.js to start everything
 
-When you are ready to start loading the files and to show the loading bar, just do : 
-`myLoading.start()`
+When you are ready to start loading the files, just do : 
+```javascript
+myLoading.start()
+```
 
-**You should now see a loading bar !**
+**You should now see a loading bar (be sure to call drawing if you use your own canvas) !**
 
 **When loading is finished, you can now use your objects that you declared !**
 
@@ -89,7 +101,9 @@ When you are ready to start loading the files and to show the loading bar, just 
 
 If you want your loading bar to have a border of a specific color, you just have to call : 
 
-`myLoading.setBorder(width, color)`
+```javascript
+myLoading.setBorder(width, color)
+```
 
 **width** is the width in pixel of the border.
 
@@ -99,7 +113,9 @@ If you want your loading bar to have a border of a specific color, you just have
 
 If you wish to change the colors of your loading bar, it is possible. 
 
-`myLoading.setColors(backgroudColor, fillColor);`
+```javascript
+myLoading.setColors(backgroudColor, fillColor);
+```
 
 ## Textures for you
 
@@ -107,11 +123,15 @@ You know how to set colors to your bar. But what if you want to put textures on 
 
 To set the texture of the fill bar : 
 
-`myLoading.setFillImage(path);`
+```javascript
+myLoading.setFillImage(path);
+```
 
 To set the texture of the background of the loading bar : 
 
-`myLoading.setBackgroundImage(path);`
+```javascript
+myLoading.setBackgroundImage(path);
+```
 
 ## Destroying loading bar after loading
 
@@ -119,7 +139,9 @@ By default, when loading is finished, the canvas containing the loading bar is r
 
 But it can be useful to set an amount of time before making the canvas disappear. If you want to display the loading bar 1 second after the loading has been finished, just call : 
 
-`myLoading.setCloseTime(1000)`
+```javascript
+myLoading.setCloseTime(1000)
+```
 
 *Time parameter must be in milliseconds.*
 
