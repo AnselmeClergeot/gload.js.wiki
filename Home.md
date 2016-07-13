@@ -39,7 +39,8 @@ If your website already uses canvas, you need to inform which canvas element wil
 
 You will have to draw the loading bar during your drawing update function, for example : 
 
-`setInterval(function() {
+```javascript
+setInterval(function() {
 
 ctx.clearRect(0, 0, canvas.width, canvas.height);
 
@@ -51,7 +52,8 @@ myLoading.draw();
 
 },
 
-fps);`
+fps);
+```
 
 Do not forget to clear your canvas, .draw() function do not clear it for you.
 
